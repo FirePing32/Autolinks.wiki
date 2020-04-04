@@ -20,9 +20,9 @@ Here's my favorite button of the moment
 
 ![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)
 
-Pick an app name. How about Autolinks-{yourusername} ?
+Pick an app name. How about _Autolinks-{yourusername}_ ?
 
-There are some environment variables that you need to add over there. Use the GitHub token we generated in the GITHUB_TOKEN field. Now [create a secret](http://passwordsgenerator.net/) and set it to GITHUB_PAYLOAD_SECRET.
+There are some environment variables that you need to add over there. Use the GitHub token we generated in the `GITHUB_TOKEN` field. Now [create a secret](http://passwordsgenerator.net/) and set it to `GITHUB_PAYLOAD_SECRET`.
 
 ## Step 4 : Configure webhooks
 
