@@ -1,4 +1,3 @@
-# Instructions to deploy a fork
 Hello !
 
 You must be here because you either want to enable the service for some private repositories you maintain or to experiment with the bot by creating a fork. That's awesome !
