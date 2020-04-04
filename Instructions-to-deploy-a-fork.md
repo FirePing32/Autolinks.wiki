@@ -2,7 +2,7 @@ Hello !
 
 You must be here because you either want to enable the service for some private repositories you maintain or to experiment with the bot by creating a fork. That's awesome !
 
-Note : The simplest (not recommended) solution is to add the bot @Autolinks as a collaborator to the repositories you want this service to work for. But that does not guarantee the privacy of your code. The following instructions are hence written for maintaining the privacy.
+Note : The simplest (not recommended) solution is to add the bot [@Autolinks](https://github.com/Autolinks) as a collaborator to the repositories you want this service to work for. But that does not guarantee the privacy of your code. The following instructions are hence written for maintaining the privacy.
 
 ## Step 1 : Create a GitHub account
 
@@ -22,7 +22,7 @@ Here's my favorite button of the moment
 
 Pick an app name. How about Autolinks-{yourusername} ?
 
-There are some environment variables that you need to add over there. Use the GitHub token we generated in the GITHUB_TOKEN field. Now create a secret and set it to GITHUB_PAYLOAD_SECRET.
+There are some environment variables that you need to add over there. Use the GitHub token we generated in the GITHUB_TOKEN field. Now [create a secret](http://passwordsgenerator.net/) and set it to GITHUB_PAYLOAD_SECRET.
 
 ## Step 4 : Configure webhooks
 
@@ -41,4 +41,4 @@ Now it is important to note that your _Autolinks_ bot must have permissions to a
 
 Kudos and thanks for using _Autolinks_!
 
-~ @prakhargurunani
+~ [@prakhargurunani](https://github.com/prakhargurunani/)
