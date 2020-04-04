@@ -1,1 +1,1 @@
-Welcome to the Autolinks wiki!
+* [Instructions to deploy a fork](https://github.com/prakhargurunani/Autolinks/wiki/Instructions-to-deploy-a-fork)
