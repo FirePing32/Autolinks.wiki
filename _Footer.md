@@ -1,1 +1,1 @@
-[![Webhooks](https://a.slack-edge.com/80588/img/services/outgoing-webhook_512.png =100x100)](https://developer.github.com/webhooks/)
+[![Webhooks](https://a.slack-edge.com/80588/img/services/outgoing-webhook_512.png | width=100)](https://developer.github.com/webhooks/)
